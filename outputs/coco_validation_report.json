@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "num_images": 175,
+  "num_annotated_images": 175,
+  "num_annotations": 595,
+  "category_counts": {
+    "industrial robotic arm": 160,
+    "robotic gripper": 246,
+    "conveyor belt": 189
+  }
+}

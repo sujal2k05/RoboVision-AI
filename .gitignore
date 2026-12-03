@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large binary artifacts & caches (keep small sample outputs/configs if needed)
+data/images/*
+!data/images/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*.pt
+models/*.pth
+runs/*
+!runs/.gitkeep
+outputs/chroma_db/
+.pytest_cache/
+hf_cache/

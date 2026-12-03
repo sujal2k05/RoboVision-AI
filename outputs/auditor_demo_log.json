@@ -1,0 +1,607 @@
+[
+  {
+    "mode": "offline_tool_router",
+    "question": "Find suspiciously small bounding boxes in my dataset.",
+    "retrieved_chunks": [
+      {
+        "text": "Dataset Overview: RoboVision AI - Industrial Robotic Arm Dataset. Zero-shot annotator: IDEA-Research/grounding-dino-tiny. Total images: 175 (annotated: 175, unannotated: 0). Total annotations: 595, average 3.4 per image. Resolution widths px: {'min': 500, 'median': 1333, 'max': 8192}, heights px: {'min': 332, 'median': 1000, 'max': 5832}. Confidence score stats: {'count': 595, 'min': 0.2194, 'mean': 0.3794, 'max': 0.7192}. Overall bbox area stats (px^2): {'min': 2352.72, 'p10': 30055.88, 'median': 244923.89, 'mean': 727406.0, 'p90': 1578650.6, 'max': 26367803.72}.",
+        "metadata": {
+          "chunk_type": "overview",
+          "source": "instances.json"
+        },
+        "distance": 1.3708
+      },
+      {
+        "text": "Image robo_0145.jpg (id=145, 1476x1970): [ann_id=512, conveyor belt, bbox=[13.42, 178.89, 1451.27, 1782.51], area=2586899.55, score=0.4088]; [ann_id=513, industrial robotic arm, bbox=[15.56, 184.57, 1449.05, 1778.08], area=2576530.36, score=0.2804]\nImage robo_0146.jpg (id=146, 3049x2423): [ann_id=514, conveyor belt, bbox=[18.44, 13.25, 3002.61, 2379.05], area=7143352.29, score=0.4163]\nImage robo_0147.jpg (id=147, 1979x2560): [ann_id=515, conveyor belt, bbox=[84.84, 233.97, 1819.14, 2209.97], area=4020240.41, score=0.3513]; [ann_id=516, industrial robotic arm, bbox=[77.22, 204.66, 1833.84, 2251.25], area=4128432.18, score=0.3016]\nImage robo_0148.jpg (id=148, 3300x2550): [ann_id=517, conveyor belt, bbox=[17.6, 12.84, 3268.3, 2520.99], area=8239346.07, score=0.3892]; [ann_id=518, conveyor belt, bbox=[181.21, 471.35, 2980.34, 1756.51], area=5234988.98, score=0.3118]\nImage robo_0149.jpg (id=149, 3300x2550): [ann_id=519, conveyor belt, bbox=[34.57, 317.87, 3236.87, 2185.89], area=7075424.62, score=0.3355]; [ann_id=520, industrial robotic arm, bbox=[15.42, 16.91, 3270.71, 2518.2], area=8236312.35, score=0.2821]\nImage robo_0150.jpg (id=150, 1767x1333): [ann_id=521, conveyor belt, bbox=[11.1, 12.17, 1741.07, 1309.56], area=2280040.11, score=0.5483]; [ann_id=522, robotic gripper, bbox=[11.49, 14.02, 1740.38, 1308.13], area=2276637.61, score=0.4082]\nImage robo_0151.jpg (id=151, 768x439): [ann_id=523, industrial robotic arm, bbox=[15.1, 1.68, 282.37, 434.9], area=122801.72, score=0.4319]; [ann_id=524, conveyor belt, bbox=[4.58, 2.22, 582.76, 431.98], area=251745.62, score=0.4003]; [ann_id=525, industrial robotic arm, bbox=[4.37, 1.87, 584.23, 433.23], area=253104.32, score=0.3401]; [ann_id=526, robotic gripper, bbox=[31.13, 2.09, 265.73, 433.92], area=115307.74, score=0.2881]\nImage robo_0152.jpg (id=152, 1333x889): [ann_id=527, industrial robotic arm, bbox=[903.94, 150.51, 425.94, 641.16], area=273100.02, score=0.5509]; [ann_id=528, industrial robotic arm, bbox=[200.33, 297.54, 498.29, 498.91], area=248603.22, score=0.5052]; [ann_id=529, robotic gripper, bbox=[200.25, 297.14, 498.02, 498.74], area=248380.11, score=0.3789]; [ann_id=530, robotic gripper, bbox=[906.2, 150.36, 423.03, 640.54], area=270970.24, score=0.3607]; [ann_id=531, conveyor belt, bbox=[3.74, 621.29, 1325.15, 264.12], area=350003.79, score=0.3068]\nImage robo_0153.jpg (id=153, 750x498): [ann_id=532, conveyor belt, bbox=[74.08, 29.1, 578.79, 460.82], area=266718.93, score=0.4147]; [ann_id=533, industrial robotic arm, bbox=[71.66, 26.5, 587.38, 465.17], area=273233.11, score=0.4028]\nImage robo_0154.jpg (id=154, 900x514): [ann_id=534, robotic gripper, bbox=[284.1, 78.73, 68.87, 130.12], area=8961.9, score=0.334]; [ann_id=535, conveyor belt, bbox=[400.2, 333.48, 497.64, 134.56], area=66963.75, score=0.3206]; [ann_id=536, robotic gripper, bbox=[633.58, 87.16, 83.21, 106.36], area=8850.12, score=0.3123]; [ann_id=537, conveyor belt, bbox=[620.14, 337.11, 278.26, 99.99], area=27824.09, score=0.2911]\nImage robo_0155.jpg (id=155, 1200x800): [ann_id=538, industrial robotic arm, bbox=[411.98, 165.76, 714.11, 628.36], area=448717.7, score=0.329]; [ann_id=539, robotic gripper, bbox=[548.4, 181.34, 124.29, 614.78], area=76409.91, score=0.3134]; [ann_id=540, industrial robotic arm, bbox=[548.73, 179.96, 123.13, 616.03], area=75853.05, score=0.2869]\nImage robo_0156.jpg (id=156, 1024x576): [ann_id=541, conveyor belt, bbox=[6.05, 1.97, 815.7, 570.78], area=465586.23, score=0.5104]; [ann_id=542, robotic gripper, bbox=[765.91, 9.62, 255.78, 394.89], area=101004.67, score=0.4717]",
+        "metadata": {
+          "chunk_type": "image_annotations",
+          "source": "instances.json"
+        },
+        "distance": 1.4456
+      },
+      {
+        "text": "Training Metrics Summary: Architecture=RoboVisionCNN (custom 4-stage residual CNN from scratch). Task=Bounding-box crop classification (not an object detector). Loss=FocalClassBalancedLoss (gamma=2.0, label_smoothing=0.05). Device=cuda, Params=2421795. Train samples=490, Val samples=105. Epochs completed=15, early_stopped=True. Best epoch=9, best_val_loss=0.4885, best_val_accuracy=0.3524, best_val_macro_f1=0.2952. Best per-class metrics: {\"industrial robotic arm\": {\"precision\": 0.3704, \"recall\": 0.3448, \"f1\": 0.3571, \"support\": 29}, \"robotic gripper\": {\"precision\": 0.2, \"recall\": 0.0238, \"f1\": 0.0426, \"support\": 42}, \"conveyor belt\": {\"precision\": 0.3562, \"recall\": 0.7647, \"f1\": 0.486, \"support\": 34}}.",
+        "metadata": {
+          "chunk_type": "training_summary",
+          "source": "training_metrics.json"
+        },
+        "distance": 1.447
+      },
+      {
+        "text": "Category 'robotic gripper' (id=2, supercategory=robotics): count=246, area_px_stats={\"min\": 2352.72, \"p10\": 16805.62, \"median\": 219469.55, \"mean\": 480244.89, \"p90\": 1094340.21, \"max\": 6241590.75}, image_coverage_pct_stats={\"min\": 0.249, \"median\": 15.99, \"mean\": 25.99, \"max\": 98.32}, smallest_examples=[{\"annotation_id\": 10, \"image_file\": \"robo_0004.jpg\", \"category\": \"robotic gripper\", \"bbox\": [206.03, 342.37, 52.61, 44.72], \"area_px\": 2352.72, \"image_coverage_pct\": 0.25}, {\"annotation_id\": 157, \"image_file\": \"robo_0044.jpg\", \"category\": \"robotic gripper\", \"bbox\": [306.6, 163.02, 56.7, 56.52], \"area_px\": 3204.68, \"image_coverage_pct\": 1.52}, {\"annotation_id\": 228, \"image_file\": \"robo_0066.jpg\", \"category\": \"robotic gripper\", \"bbox\": [494.71, 533.84, 48.57, 71.04], \"area_px\": 3450.41, \"image_coverage_pct\": 0.46}].",
+        "metadata": {
+          "category": "robotic gripper",
+          "chunk_type": "category_stats",
+          "source": "instances.json"
+        },
+        "distance": 1.4675
+      }
+    ],
+    "tool_calls": [
+      {
+        "tool": "detect_small_boxes",
+        "args": {
+          "area_threshold_px": 2500.0,
+          "area_ratio_threshold": 0.015,
+          "limit": 15
+        },
+        "result": {
+          "criteria": {
+            "area_threshold_px": 2500.0,
+            "area_ratio_threshold": 0.015
+          },
+          "total_flagged": 32,
+          "flagged_pct_of_dataset": 5.38,
+          "flagged_by_category": {
+            "robotic gripper": 26,
+            "industrial robotic arm": 2,
+            "conveyor belt": 4
+          },
+          "smallest_flagged_boxes": [
+            {
+              "annotation_id": 10,
+              "image_id": 4,
+              "file_name": "robo_0004.jpg",
+              "image_dimensions": "1280x738",
+              "category": "robotic gripper",
+              "bbox": [
+                206.03,
+                342.37,
+                52.61,
+                44.72
+              ],
+              "area_px": 2352.72,
+              "coverage_pct": 0.2491,
+              "confidence": 0.2911
+            },
+            {
+              "annotation_id": 498,
+              "image_id": 140,
+              "file_name": "robo_0140.jpg",
+              "image_dimensions": "1000x1500",
+              "category": "robotic gripper",
+              "bbox": [
+                249.03,
+                72.86,
+                67.57,
+                71.3
+              ],
+              "area_px": 4817.74,
+              "coverage_pct": 0.3212,
+              "confidence": 0.4326
+            },
+            {
+              "annotation_id": 398,
+              "image_id": 109,
+              "file_name": "robo_0109.jpg",
+              "image_dimensions": "1280x853",
+              "category": "robotic gripper",
+              "bbox": [
+                864.81,
+                300.95,
+                55.59,
+                76.91
+              ],
+              "area_px": 4275.43,
+              "coverage_pct": 0.3916,
+              "confidence": 0.4654
+            },
+            {
+              "annotation_id": 391,
+              "image_id": 107,
+              "file_name": "robo_0107.jpg",
+              "image_dimensions": "1280x853",
+              "category": "robotic gripper",
+              "bbox": [
+                1162.69,
+                541.69,
+                64.55,
+                78.0
+              ],
+              "area_px": 5034.9,
+              "coverage_pct": 0.4611,
+              "confidence": 0.4034
+            },
+            {
+              "annotation_id": 228,
+              "image_id": 66,
+              "file_name": "robo_0066.jpg",
+              "image_dimensions": "1152x648",
+              "category": "robotic gripper",
+              "bbox": [
+                494.71,
+                533.84,
+                48.57,
+                71.04
+              ],
+              "area_px": 3450.41,
+              "coverage_pct": 0.4622,
+              "confidence": 0.3498
+            },
+            {
+              "annotation_id": 388,
+              "image_id": 106,
+              "file_name": "robo_0106.jpg",
+              "image_dimensions": "1920x740",
+              "category": "industrial robotic arm",
+              "bbox": [
+                299.06,
+                226.99,
+                42.02,
+                164.28
+              ],
+              "area_px": 6903.05,
+              "coverage_pct": 0.4859,
+              "confidence": 0.3249
+            },
+            {
+              "annotation_id": 554,
+              "image_id": 162,
+              "file_name": "robo_0162.jpg",
+              "image_dimensions": "1333x889",
+              "category": "robotic gripper",
+              "bbox": [
+                1052.0,
+                659.06,
+                107.53,
+                54.82
+              ],
+              "area_px": 5894.79,
+              "coverage_pct": 0.4974,
+              "confidence": 0.393
+            },
+            {
+              "annotation_id": 9,
+              "image_id": 4,
+              "file_name": "robo_0004.jpg",
+              "image_dimensions": "1280x738",
+              "category": "robotic gripper",
+              "bbox": [
+                627.26,
+                430.75,
+                68.33,
+                72.77
+              ],
+              "area_px": 4972.37,
+              "coverage_pct": 0.5264,
+              "confidence": 0.352
+            },
+            {
+              "annotation_id": 562,
+              "image_id": 164,
+              "file_name": "robo_0164.jpg",
+              "image_dimensions": "2449x1632",
+              "category": "robotic gripper",
+              "bbox": [
+                1132.68,
+                971.17,
+                146.06,
+                171.65
+              ],
+              "area_px": 25071.2,
+              "coverage_pct": 0.6273,
+              "confidence": 0.3418
+            },
+            {
+              "annotation_id": 337,
+              "image_id": 91,
+              "file_name": "robo_0091.jpg",
+              "image_dimensions": "1400x656",
+              "category": "robotic gripper",
+              "bbox": [
+                492.88,
+                359.27,
+                57.38,
+                112.62
+              ],
+              "area_px": 6462.14,
+              "coverage_pct": 0.7036,
+              "confidence": 0.3896
+            },
+            {
+              "annotation_id": 396,
+              "image_id": 108,
+              "file_name": "robo_0108.jpg",
+              "image_dimensions": "2048x1178",
+              "category": "conveyor belt",
+              "bbox": [
+                1499.13,
+                931.72,
+                255.68,
+                67.01
+              ],
+              "area_px": 17133.12,
+              "coverage_pct": 0.7102,
+              "confidence": 0.3
+            },
+            {
+              "annotation_id": 544,
+              "image_id": 157,
+              "file_name": "robo_0157.jpg",
+              "image_dimensions": "900x600",
+              "category": "robotic gripper",
+              "bbox": [
+                477.3,
+                181.43,
+                53.4,
+                75.4
+              ],
+              "area_px": 4026.36,
+              "coverage_pct": 0.7456,
+              "confidence": 0.3126
+            },
+            {
+              "annotation_id": 257,
+              "image_id": 71,
+              "file_name": "robo_0071.jpg",
+              "image_dimensions": "1920x1080",
+              "category": "robotic gripper",
+              "bbox": [
+                158.29,
+                409.0,
+                106.09,
+                153.95
+              ],
+              "area_px": 16332.56,
+              "coverage_pct": 0.7876,
+              "confidence": 0.2846
+            },
+            {
+              "annotation_id": 254,
+              "image_id": 71,
+              "file_name": "robo_0071.jpg",
+              "image_dimensions": "1920x1080",
+              "category": "robotic gripper",
+              "bbox": [
+                291.51,
+                400.58,
+                89.07,
+                193.99
+              ],
+              "area_px": 17278.69,
+              "coverage_pct": 0.8333,
+              "confidence": 0.3385
+            },
+            {
+              "annotation_id": 223,
+              "image_id": 64,
+              "file_name": "robo_0064.jpg",
+              "image_dimensions": "1200x632",
+              "category": "conveyor belt",
+              "bbox": [
+                975.23,
+                599.17,
+                217.42,
+                30.7
+              ],
+              "area_px": 6674.79,
+              "coverage_pct": 0.8801,
+              "confidence": 0.518
+            }
+          ]
+        }
+      }
+    ],
+    "answer": "[OFFLINE TOOL-ROUTER MODE \u2014 set GEMINI_API_KEY in .env for Gemini LLM synthesis]\nRetrieved 4 RAG context chunk(s) from ChromaDB.\nExecuted 1 deterministic Python tool(s):\n\n--- detect_small_boxes() ---\n{\n  \"criteria\": {\n    \"area_threshold_px\": 2500.0,\n    \"area_ratio_threshold\": 0.015\n  },\n  \"total_flagged\": 32,\n  \"flagged_pct_of_dataset\": 5.38,\n  \"flagged_by_category\": {\n    \"robotic gripper\": 26,\n    \"industrial robotic arm\": 2,\n    \"conveyor belt\": 4\n  },\n  \"smallest_flagged_boxes\": [\n    {\n      \"annotation_id\": 10,\n      \"image_id\": 4,\n      \"file_name\": \"robo_0004.jpg\",\n      \"image_dimensions\": \"1280x738\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        206.03,\n        342.37,\n        52.61,\n        44.72\n      ],\n      \"area_px\": 2352.72,\n      \"coverage_pct\": 0.2491,\n      \"confidence\": 0.2911\n    },\n    {\n      \"annotation_id\": 498,\n      \"image_id\": 140,\n      \"file_name\": \"robo_0140.jpg\",\n      \"image_dimensions\": \"1000x1500\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        249.03,\n        72.86,\n        67.57,\n        71.3\n      ],\n      \"area_px\": 4817.74,\n      \"coverage_pct\": 0.3212,\n      \"confidence\": 0.4326\n    },\n    {\n      \"annotation_id\": 398,\n      \"image_id\": 109,\n      \"file_name\": \"robo_0109.jpg\",\n      \"image_dimensions\": \"1280x853\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        864.81,\n        300.95,\n        55.59,\n        76.91\n      ],\n      \"area_px\": 4275.43,\n      \"coverage_pct\": 0.3916,\n      \"confidence\": 0.4654\n    },\n    {\n      \"annotation_id\": 391,\n      \"image_id\": 107,\n      \"file_name\": \"robo_0107.jpg\",\n      \"image_dimensions\": \"1280x853\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        1162.69,\n        541.69,\n        64.55,\n        78.0\n      ],\n      \"area_px\": 5034.9,\n      \"coverage_pct\": 0.4611,\n      \"confidence\": 0.4034\n    },\n    {\n      \"annotation_id\": 228,\n      \"image_id\": 66,\n      \"file_name\": \"robo_0066.jpg\",\n      \"image_dimensions\": \"1152x648\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        494.71,\n        533.84,\n        48.57,\n        71.04\n      ],\n      \"area_px\": 3450.41,\n      \"coverage_pct\": 0.4622,\n      \"confidence\": 0.3498\n    },\n    {\n      \"annotation_id\": 388,\n      \"image_id\": 106,\n      \"file_name\": \"robo_0106.jpg\",\n      \"image_dimensions\": \"1920x740\",\n      \"category\": \"industrial robotic arm\",\n      \"bbox\": [\n        299.06,\n        226.99,\n        42.02,\n        164.28\n      ],\n      \"area_px\": 6903.05,\n      \"coverage_pct\": 0.4859,\n      \"confidence\": 0.3249\n    },\n    {\n      \"annotation_id\": 554,\n      \"image_id\": 162,\n      \"file_name\": \"robo_0162.jpg\",\n      \"image_dimensions\": \"1333x889\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        1052.0,\n        659.06,\n        107.53,\n        54.82\n      ],\n      \"area_px\": 5894.79,\n      \"coverage_pct\": 0.4974,\n      \"confidence\": 0.393\n    },\n    {\n      \"annotation_id\": 9,\n      \"image_id\": 4,\n      \"file_name\": \"robo_0004.jpg\",\n      \"image_dimensions\": \"1280x738\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        627.26,\n        430.75,\n        68.33,\n        72.77\n      ],\n      \"area_px\": 4972.37,\n      \"coverage_pct\": 0.5264,\n      \"confidence\": 0.352\n    },\n    {\n      \"annotation_id\": 562,\n      \"image_id\": 164,\n      \"file_name\": \"robo_0164.jpg\",\n      \"image_dimensions\": \"2449x1632\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        1132.68,\n        971.17,\n        146.06,\n        171.65\n      ],\n      \"area_px\": 25071.2,\n      \"coverage_pct\": 0.6273,\n      \"confidence\": 0.3418\n    },\n    {\n      \"annotation_id\": 337,\n      \"image_id\": 91,\n      \"file_name\": \"robo_0091.jpg\",\n      \"image_dimensions\": \"1400x656\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        492.88,\n        359.27,\n        57.38,\n        112.62\n      ],\n      \"area_px\": 6462.14,\n      \"coverage_pct\": 0.7036,\n      \"confidence\": 0.3896\n    },\n    {\n      \"annotation_id\": 396,\n      \"image_id\": 108,\n      \"file_name\": \"robo_0108.jpg\",\n      \"image_dimensions\": \"2048x1178\",\n      \"category\": \"conveyor belt\",\n      \"bbox\": [\n        1499.13,\n        931.72,\n        255.68,\n        67.01\n      ],\n      \"area_px\": 17133.12,\n      \"coverage_pct\": 0.7102,\n      \"confidence\": 0.3\n    },\n    {\n      \"annotation_id\": 544,\n      \"image_id\": 157,\n      \"file_name\": \"robo_0157.jpg\",\n      \"image_dimensions\": \"900x600\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        477.3,\n        181.43,\n        53.4,\n        75.4\n      ],\n      \"area_px\": 4026.36,\n      \"coverage_pct\": 0.7456,\n      \"confidence\": 0.3126\n    },\n    {\n      \"annotation_id\": 257,\n      \"image_id\": 71,\n      \"file_name\": \"robo_0071.jpg\",\n      \"image_dimensions\": \"1920x1080\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        158.29,\n        409.0,\n        106.09,\n        153.95\n      ],\n      \"area_px\": 16332.56,\n      \"coverage_pct\": 0.7876,\n      \"confidence\": 0.2846\n    },\n    {\n      \"annotation_id\": 254,\n      \"image_id\": 71,\n      \"file_name\": \"robo_0071.jpg\",\n      \"image_dimensions\": \"1920x1080\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        291.51,\n        400.58,\n        89.07,\n        193.99\n      ],\n      \"area_px\": 17278.69,\n      \"coverage_pct\": 0.8333,\n      \"confidence\": 0.3385\n    },\n    {\n      \"annotation_id\": 223,\n      \"image_id\": 64,\n      \"file_name\": \"robo_0064.jpg\",\n      \"image_dimensions\": \"1200x632\",\n      \"category\": \"conveyor belt\",\n      \"bbox\": [\n        975.23,\n        599.17,\n        217.42,\n        30.7\n      ],\n      \"area_px\": 6674.79,\n      \"coverage_pct\": 0.8801,\n      \"confidence\": 0.518\n    }\n  ]\n}"
+  },
+  {
+    "mode": "offline_tool_router",
+    "question": "Which category has the most annotations?",
+    "retrieved_chunks": [
+      {
+        "text": "Category Distribution Summary: Majority category is 'robotic gripper' with 246 annotations. Minority category is 'industrial robotic arm' with 160 annotations. Imbalance ratio (max/min): 1.538. Full distribution: [{\"category\": \"robotic gripper\", \"count\": 246, \"share_pct\": 41.34}, {\"category\": \"conveyor belt\", \"count\": 189, \"share_pct\": 31.76}, {\"category\": \"industrial robotic arm\", \"count\": 160, \"share_pct\": 26.89}].",
+        "metadata": {
+          "chunk_type": "class_distribution",
+          "source": "instances.json"
+        },
+        "distance": 1.0202
+      },
+      {
+        "text": "Category 'robotic gripper' (id=2, supercategory=robotics): count=246, area_px_stats={\"min\": 2352.72, \"p10\": 16805.62, \"median\": 219469.55, \"mean\": 480244.89, \"p90\": 1094340.21, \"max\": 6241590.75}, image_coverage_pct_stats={\"min\": 0.249, \"median\": 15.99, \"mean\": 25.99, \"max\": 98.32}, smallest_examples=[{\"annotation_id\": 10, \"image_file\": \"robo_0004.jpg\", \"category\": \"robotic gripper\", \"bbox\": [206.03, 342.37, 52.61, 44.72], \"area_px\": 2352.72, \"image_coverage_pct\": 0.25}, {\"annotation_id\": 157, \"image_file\": \"robo_0044.jpg\", \"category\": \"robotic gripper\", \"bbox\": [306.6, 163.02, 56.7, 56.52], \"area_px\": 3204.68, \"image_coverage_pct\": 1.52}, {\"annotation_id\": 228, \"image_file\": \"robo_0066.jpg\", \"category\": \"robotic gripper\", \"bbox\": [494.71, 533.84, 48.57, 71.04], \"area_px\": 3450.41, \"image_coverage_pct\": 0.46}].",
+        "metadata": {
+          "category": "robotic gripper",
+          "chunk_type": "category_stats",
+          "source": "instances.json"
+        },
+        "distance": 1.3675
+      },
+      {
+        "text": "Category 'conveyor belt' (id=3, supercategory=industrial_equipment): count=189, area_px_stats={\"min\": 6674.79, \"p10\": 35273.96, \"median\": 220068.48, \"mean\": 793479.05, \"p90\": 2036322.7, \"max\": 9514295.22}, image_coverage_pct_stats={\"min\": 0.71, \"median\": 16.06, \"mean\": 30.86, \"max\": 98.58}, smallest_examples=[{\"annotation_id\": 223, \"image_file\": \"robo_0064.jpg\", \"category\": \"conveyor belt\", \"bbox\": [975.23, 599.17, 217.42, 30.7], \"area_px\": 6674.79, \"image_coverage_pct\": 0.88}, {\"annotation_id\": 33, \"image_file\": \"robo_0012.jpg\", \"category\": \"conveyor belt\", \"bbox\": [209.11, 89.86, 90.43, 116.27], \"area_px\": 10514.3, \"image_coverage_pct\": 2.16}, {\"annotation_id\": 27, \"image_file\": \"robo_0010.jpg\", \"category\": \"conveyor belt\", \"bbox\": [137.22, 396.52, 367.86, 28.85], \"area_px\": 10612.76, \"image_coverage_pct\": 3.89}].",
+        "metadata": {
+          "category": "conveyor belt",
+          "chunk_type": "category_stats",
+          "source": "instances.json"
+        },
+        "distance": 1.3802
+      },
+      {
+        "text": "Category 'industrial robotic arm' (id=1, supercategory=robotics): count=160, area_px_stats={\"min\": 6903.05, \"p10\": 70767.15, \"median\": 311118.51, \"mean\": 1029367.4, \"p90\": 1623493.39, \"max\": 26367803.72}, image_coverage_pct_stats={\"min\": 0.486, \"median\": 36.5, \"mean\": 39.39, \"max\": 98.48}, smallest_examples=[{\"annotation_id\": 388, \"image_file\": \"robo_0106.jpg\", \"category\": \"industrial robotic arm\", \"bbox\": [299.06, 226.99, 42.02, 164.28], \"area_px\": 6903.05, \"image_coverage_pct\": 0.49}, {\"annotation_id\": 216, \"image_file\": \"robo_0061.jpg\", \"category\": \"industrial robotic arm\", \"bbox\": [816.54, 61.18, 119.45, 107.4], \"area_px\": 12828.93, \"image_coverage_pct\": 1.32}, {\"annotation_id\": 574, \"image_file\": \"robo_0169.jpg\", \"category\": \"industrial robotic arm\", \"bbox\": [423.95, 161.96, 86.86, 174.31], \"area_px\": 15140.57, \"image_coverage_pct\": 3.84}].",
+        "metadata": {
+          "category": "industrial robotic arm",
+          "chunk_type": "category_stats",
+          "source": "instances.json"
+        },
+        "distance": 1.4129
+      }
+    ],
+    "tool_calls": [
+      {
+        "tool": "get_class_distribution",
+        "args": {},
+        "result": {
+          "total_annotations": 595,
+          "majority_category": "robotic gripper",
+          "majority_count": 246,
+          "minority_category": "industrial robotic arm",
+          "minority_count": 160,
+          "imbalance_ratio_max_over_min": 1.538,
+          "distribution": [
+            {
+              "category": "robotic gripper",
+              "count": 246,
+              "share_pct": 41.34
+            },
+            {
+              "category": "conveyor belt",
+              "count": 189,
+              "share_pct": 31.76
+            },
+            {
+              "category": "industrial robotic arm",
+              "count": 160,
+              "share_pct": 26.89
+            }
+          ]
+        }
+      }
+    ],
+    "answer": "[OFFLINE TOOL-ROUTER MODE \u2014 set GEMINI_API_KEY in .env for Gemini LLM synthesis]\nRetrieved 4 RAG context chunk(s) from ChromaDB.\nExecuted 1 deterministic Python tool(s):\n\n--- get_class_distribution() ---\n{\n  \"total_annotations\": 595,\n  \"majority_category\": \"robotic gripper\",\n  \"majority_count\": 246,\n  \"minority_category\": \"industrial robotic arm\",\n  \"minority_count\": 160,\n  \"imbalance_ratio_max_over_min\": 1.538,\n  \"distribution\": [\n    {\n      \"category\": \"robotic gripper\",\n      \"count\": 246,\n      \"share_pct\": 41.34\n    },\n    {\n      \"category\": \"conveyor belt\",\n      \"count\": 189,\n      \"share_pct\": 31.76\n    },\n    {\n      \"category\": \"industrial robotic arm\",\n      \"count\": 160,\n      \"share_pct\": 26.89\n    }\n  ]\n}"
+  },
+  {
+    "mode": "offline_tool_router",
+    "question": "How did the custom CNN perform during training, and how might class imbalance or box sizes affect it?",
+    "retrieved_chunks": [
+      {
+        "text": "Training Metrics Summary: Architecture=RoboVisionCNN (custom 4-stage residual CNN from scratch). Task=Bounding-box crop classification (not an object detector). Loss=FocalClassBalancedLoss (gamma=2.0, label_smoothing=0.05). Device=cuda, Params=2421795. Train samples=490, Val samples=105. Epochs completed=15, early_stopped=True. Best epoch=9, best_val_loss=0.4885, best_val_accuracy=0.3524, best_val_macro_f1=0.2952. Best per-class metrics: {\"industrial robotic arm\": {\"precision\": 0.3704, \"recall\": 0.3448, \"f1\": 0.3571, \"support\": 29}, \"robotic gripper\": {\"precision\": 0.2, \"recall\": 0.0238, \"f1\": 0.0426, \"support\": 42}, \"conveyor belt\": {\"precision\": 0.3562, \"recall\": 0.7647, \"f1\": 0.486, \"support\": 34}}.",
+        "metadata": {
+          "chunk_type": "training_summary",
+          "source": "training_metrics.json"
+        },
+        "distance": 1.2262
+      },
+      {
+        "text": "Epoch-by-epoch training history:\n{\"epoch\": 1, \"train_loss\": 0.5468, \"val_loss\": 0.5134, \"train_accuracy\": 0.349, \"val_accuracy\": 0.381, \"val_macro_f1\": 0.3318, \"learning_rate\": 0.001, \"improved\": true}\n{\"epoch\": 2, \"train_loss\": 0.4794, \"val_loss\": 0.6343, \"train_accuracy\": 0.3449, \"val_accuracy\": 0.2857, \"val_macro_f1\": 0.2816, \"learning_rate\": 0.000994, \"improved\": false}\n{\"epoch\": 3, \"train_loss\": 0.4776, \"val_loss\": 0.5015, \"train_accuracy\": 0.3551, \"val_accuracy\": 0.3524, \"val_macro_f1\": 0.3529, \"learning_rate\": 0.000976, \"improved\": true}\n{\"epoch\": 4, \"train_loss\": 0.4742, \"val_loss\": 0.504, \"train_accuracy\": 0.4184, \"val_accuracy\": 0.3429, \"val_macro_f1\": 0.2591, \"learning_rate\": 0.000946, \"improved\": false}\n{\"epoch\": 5, \"train_loss\": 0.4555, \"val_loss\": 0.6324, \"train_accuracy\": 0.4184, \"val_accuracy\": 0.3048, \"val_macro_f1\": 0.2763, \"learning_rate\": 0.000905, \"improved\": false}\n{\"epoch\": 6, \"train_loss\": 0.4472, \"val_loss\": 0.5347, \"train_accuracy\": 0.402, \"val_accuracy\": 0.3429, \"val_macro_f1\": 0.246, \"learning_rate\": 0.000855, \"improved\": false}\n{\"epoch\": 7, \"train_loss\": 0.444, \"val_loss\": 0.5116, \"train_accuracy\": 0.4551, \"val_accuracy\": 0.3524, \"val_macro_f1\": 0.3198, \"learning_rate\": 0.000796, \"improved\": false}\n{\"epoch\": 8, \"train_loss\": 0.4517, \"val_loss\": 0.4921, \"train_accuracy\": 0.4449, \"val_accuracy\": 0.3333, \"val_macro_f1\": 0.3263, \"learning_rate\": 0.00073, \"improved\": true}\n{\"epoch\": 9, \"train_loss\": 0.4378, \"val_loss\": 0.4885, \"train_accuracy\": 0.4163, \"val_accuracy\": 0.3524, \"val_macro_f1\": 0.2952, \"learning_rate\": 0.000658, \"improved\": true}\n{\"epoch\": 10, \"train_loss\": 0.4114, \"val_loss\": 0.499, \"train_accuracy\": 0.4735, \"val_accuracy\": 0.381, \"val_macro_f1\": 0.3439, \"learning_rate\": 0.000582, \"improved\": false}\n{\"epoch\": 11, \"train_loss\": 0.437, \"val_loss\": 0.4928, \"train_accuracy\": 0.4306, \"val_accuracy\": 0.4, \"val_macro_f1\": 0.3685, \"learning_rate\": 0.000505, \"improved\": false}\n{\"epoch\": 12, \"train_loss\": 0.4127, \"val_loss\": 0.564, \"train_accuracy\": 0.4673, \"val_accuracy\": 0.381, \"val_macro_f1\": 0.3224, \"learning_rate\": 0.000428, \"improved\": false}\n{\"epoch\": 13, \"train_loss\": 0.4118, \"val_loss\": 0.519, \"train_accuracy\": 0.4714, \"val_accuracy\": 0.4, \"val_macro_f1\": 0.3506, \"learning_rate\": 0.000352, \"improved\": false}\n{\"epoch\": 14, \"train_loss\": 0.3917, \"val_loss\": 0.5284, \"train_accuracy\": 0.4755, \"val_accuracy\": 0.3905, \"val_macro_f1\": 0.3405, \"learning_rate\": 0.00028, \"improved\": false}\n{\"epoch\": 15, \"train_loss\": 0.4039, \"val_loss\": 0.4909, \"train_accuracy\": 0.4531, \"val_accuracy\": 0.4286, \"val_macro_f1\": 0.3955, \"learning_rate\": 0.000214, \"improved\": false}",
+        "metadata": {
+          "chunk_type": "training_history",
+          "source": "training_metrics.json"
+        },
+        "distance": 1.4834
+      },
+      {
+        "text": "Category Distribution Summary: Majority category is 'robotic gripper' with 246 annotations. Minority category is 'industrial robotic arm' with 160 annotations. Imbalance ratio (max/min): 1.538. Full distribution: [{\"category\": \"robotic gripper\", \"count\": 246, \"share_pct\": 41.34}, {\"category\": \"conveyor belt\", \"count\": 189, \"share_pct\": 31.76}, {\"category\": \"industrial robotic arm\", \"count\": 160, \"share_pct\": 26.89}].",
+        "metadata": {
+          "chunk_type": "class_distribution",
+          "source": "instances.json"
+        },
+        "distance": 1.5218
+      },
+      {
+        "text": "Dataset Overview: RoboVision AI - Industrial Robotic Arm Dataset. Zero-shot annotator: IDEA-Research/grounding-dino-tiny. Total images: 175 (annotated: 175, unannotated: 0). Total annotations: 595, average 3.4 per image. Resolution widths px: {'min': 500, 'median': 1333, 'max': 8192}, heights px: {'min': 332, 'median': 1000, 'max': 5832}. Confidence score stats: {'count': 595, 'min': 0.2194, 'mean': 0.3794, 'max': 0.7192}. Overall bbox area stats (px^2): {'min': 2352.72, 'p10': 30055.88, 'median': 244923.89, 'mean': 727406.0, 'p90': 1578650.6, 'max': 26367803.72}.",
+        "metadata": {
+          "chunk_type": "overview",
+          "source": "instances.json"
+        },
+        "distance": 1.6057
+      }
+    ],
+    "tool_calls": [
+      {
+        "tool": "get_class_distribution",
+        "args": {},
+        "result": {
+          "total_annotations": 595,
+          "majority_category": "robotic gripper",
+          "majority_count": 246,
+          "minority_category": "industrial robotic arm",
+          "minority_count": 160,
+          "imbalance_ratio_max_over_min": 1.538,
+          "distribution": [
+            {
+              "category": "robotic gripper",
+              "count": 246,
+              "share_pct": 41.34
+            },
+            {
+              "category": "conveyor belt",
+              "count": 189,
+              "share_pct": 31.76
+            },
+            {
+              "category": "industrial robotic arm",
+              "count": 160,
+              "share_pct": 26.89
+            }
+          ]
+        }
+      },
+      {
+        "tool": "calculate_bbox_areas",
+        "args": {
+          "category_name": null
+        },
+        "result": {
+          "category_filter": "ALL",
+          "count": 595,
+          "area_px_stats": {
+            "min": 2352.72,
+            "p10": 30055.88,
+            "median": 244923.89,
+            "mean": 727406.0,
+            "p90": 1578650.6,
+            "max": 26367803.72
+          },
+          "image_coverage_pct_stats": {
+            "min": 0.249,
+            "median": 20.92,
+            "mean": 31.14,
+            "max": 98.58
+          },
+          "smallest_3": [
+            {
+              "annotation_id": 10,
+              "image_file": "robo_0004.jpg",
+              "category": "robotic gripper",
+              "bbox": [
+                206.03,
+                342.37,
+                52.61,
+                44.72
+              ],
+              "area_px": 2352.72,
+              "image_coverage_pct": 0.25
+            },
+            {
+              "annotation_id": 157,
+              "image_file": "robo_0044.jpg",
+              "category": "robotic gripper",
+              "bbox": [
+                306.6,
+                163.02,
+                56.7,
+                56.52
+              ],
+              "area_px": 3204.68,
+              "image_coverage_pct": 1.52
+            },
+            {
+              "annotation_id": 228,
+              "image_file": "robo_0066.jpg",
+              "category": "robotic gripper",
+              "bbox": [
+                494.71,
+                533.84,
+                48.57,
+                71.04
+              ],
+              "area_px": 3450.41,
+              "image_coverage_pct": 0.46
+            }
+          ],
+          "largest_3": [
+            {
+              "annotation_id": 350,
+              "image_file": "robo_0095.jpg",
+              "category": "industrial robotic arm",
+              "bbox": [
+                1315.67,
+                148.94,
+                4986.3,
+                5288.05
+              ],
+              "area_px": 26367803.72,
+              "image_coverage_pct": 58.91
+            },
+            {
+              "annotation_id": 17,
+              "image_file": "robo_0007.jpg",
+              "category": "industrial robotic arm",
+              "bbox": [
+                22.08,
+                106.07,
+                4494.6,
+                5703.26
+              ],
+              "area_px": 25633872.4,
+              "image_coverage_pct": 96.79
+            },
+            {
+              "annotation_id": 18,
+              "image_file": "robo_0007.jpg",
+              "category": "conveyor belt",
+              "bbox": [
+                15.03,
+                3705.88,
+                4508.29,
+                2110.4
+              ],
+              "area_px": 9514295.22,
+              "image_coverage_pct": 35.93
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_training_metrics",
+        "args": {},
+        "result": {
+          "available": true,
+          "model_architecture": "RoboVisionCNN (custom 4-stage residual CNN from scratch)",
+          "task_type": "Bounding-box crop classification (not an object detector)",
+          "loss_function": "FocalClassBalancedLoss (gamma=2.0, label_smoothing=0.05)",
+          "device": "cuda",
+          "total_parameters": 2421795,
+          "train_samples": 490,
+          "val_samples": 105,
+          "epochs_completed": 15,
+          "early_stopped": true,
+          "best_epoch": 9,
+          "best_val_loss": 0.4885,
+          "best_val_accuracy": 0.3524,
+          "best_val_macro_f1": 0.2952,
+          "last_epoch_summary": {
+            "epoch": 15,
+            "train_loss": 0.4039,
+            "val_loss": 0.4909,
+            "train_accuracy": 0.4531,
+            "val_accuracy": 0.4286,
+            "val_macro_f1": 0.3955,
+            "learning_rate": 0.000214,
+            "improved": false
+          },
+          "best_per_class_metrics": {
+            "industrial robotic arm": {
+              "precision": 0.3704,
+              "recall": 0.3448,
+              "f1": 0.3571,
+              "support": 29
+            },
+            "robotic gripper": {
+              "precision": 0.2,
+              "recall": 0.0238,
+              "f1": 0.0426,
+              "support": 42
+            },
+            "conveyor belt": {
+              "precision": 0.3562,
+              "recall": 0.7647,
+              "f1": 0.486,
+              "support": 34
+            }
+          },
+          "tensorboard_log_dir": "runs\\robovision_cnn_20261203_084825"
+        }
+      }
+    ],
+    "answer": "[OFFLINE TOOL-ROUTER MODE \u2014 set GEMINI_API_KEY in .env for Gemini LLM synthesis]\nRetrieved 4 RAG context chunk(s) from ChromaDB.\nExecuted 3 deterministic Python tool(s):\n\n--- get_class_distribution() ---\n{\n  \"total_annotations\": 595,\n  \"majority_category\": \"robotic gripper\",\n  \"majority_count\": 246,\n  \"minority_category\": \"industrial robotic arm\",\n  \"minority_count\": 160,\n  \"imbalance_ratio_max_over_min\": 1.538,\n  \"distribution\": [\n    {\n      \"category\": \"robotic gripper\",\n      \"count\": 246,\n      \"share_pct\": 41.34\n    },\n    {\n      \"category\": \"conveyor belt\",\n      \"count\": 189,\n      \"share_pct\": 31.76\n    },\n    {\n      \"category\": \"industrial robotic arm\",\n      \"count\": 160,\n      \"share_pct\": 26.89\n    }\n  ]\n}\n\n--- calculate_bbox_areas() ---\n{\n  \"category_filter\": \"ALL\",\n  \"count\": 595,\n  \"area_px_stats\": {\n    \"min\": 2352.72,\n    \"p10\": 30055.88,\n    \"median\": 244923.89,\n    \"mean\": 727406.0,\n    \"p90\": 1578650.6,\n    \"max\": 26367803.72\n  },\n  \"image_coverage_pct_stats\": {\n    \"min\": 0.249,\n    \"median\": 20.92,\n    \"mean\": 31.14,\n    \"max\": 98.58\n  },\n  \"smallest_3\": [\n    {\n      \"annotation_id\": 10,\n      \"image_file\": \"robo_0004.jpg\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        206.03,\n        342.37,\n        52.61,\n        44.72\n      ],\n      \"area_px\": 2352.72,\n      \"image_coverage_pct\": 0.25\n    },\n    {\n      \"annotation_id\": 157,\n      \"image_file\": \"robo_0044.jpg\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        306.6,\n        163.02,\n        56.7,\n        56.52\n      ],\n      \"area_px\": 3204.68,\n      \"image_coverage_pct\": 1.52\n    },\n    {\n      \"annotation_id\": 228,\n      \"image_file\": \"robo_0066.jpg\",\n      \"category\": \"robotic gripper\",\n      \"bbox\": [\n        494.71,\n        533.84,\n        48.57,\n        71.04\n      ],\n      \"area_px\": 3450.41,\n      \"image_coverage_pct\": 0.46\n    }\n  ],\n  \"largest_3\": [\n    {\n      \"annotation_id\": 350,\n      \"image_file\": \"robo_0095.jpg\",\n      \"category\": \"industrial robotic arm\",\n      \"bbox\": [\n        1315.67,\n        148.94,\n        4986.3,\n        5288.05\n      ],\n      \"area_px\": 26367803.72,\n      \"image_coverage_pct\": 58.91\n    },\n    {\n      \"annotation_id\": 17,\n      \"image_file\": \"robo_0007.jpg\",\n      \"category\": \"industrial robotic arm\",\n      \"bbox\": [\n        22.08,\n        106.07,\n        4494.6,\n        5703.26\n      ],\n      \"area_px\": 25633872.4,\n      \"image_coverage_pct\": 96.79\n    },\n    {\n      \"annotation_id\": 18,\n      \"image_file\": \"robo_0007.jpg\",\n      \"category\": \"conveyor belt\",\n      \"bbox\": [\n        15.03,\n        3705.88,\n        4508.29,\n        2110.4\n      ],\n      \"area_px\": 9514295.22,\n      \"image_coverage_pct\": 35.93\n    }\n  ]\n}\n\n--- get_training_metrics() ---\n{\n  \"available\": true,\n  \"model_architecture\": \"RoboVisionCNN (custom 4-stage residual CNN from scratch)\",\n  \"task_type\": \"Bounding-box crop classification (not an object detector)\",\n  \"loss_function\": \"FocalClassBalancedLoss (gamma=2.0, label_smoothing=0.05)\",\n  \"device\": \"cuda\",\n  \"total_parameters\": 2421795,\n  \"train_samples\": 490,\n  \"val_samples\": 105,\n  \"epochs_completed\": 15,\n  \"early_stopped\": true,\n  \"best_epoch\": 9,\n  \"best_val_loss\": 0.4885,\n  \"best_val_accuracy\": 0.3524,\n  \"best_val_macro_f1\": 0.2952,\n  \"last_epoch_summary\": {\n    \"epoch\": 15,\n    \"train_loss\": 0.4039,\n    \"val_loss\": 0.4909,\n    \"train_accuracy\": 0.4531,\n    \"val_accuracy\": 0.4286,\n    \"val_macro_f1\": 0.3955,\n    \"learning_rate\": 0.000214,\n    \"improved\": false\n  },\n  \"best_per_class_metrics\": {\n    \"industrial robotic arm\": {\n      \"precision\": 0.3704,\n      \"recall\": 0.3448,\n      \"f1\": 0.3571,\n      \"support\": 29\n    },\n    \"robotic gripper\": {\n      \"precision\": 0.2,\n      \"recall\": 0.0238,\n      \"f1\": 0.0426,\n      \"support\": 42\n    },\n    \"conveyor belt\": {\n      \"precision\": 0.3562,\n      \"recall\": 0.7647,\n      \"f1\": 0.486,\n      \"support\": 34\n    }\n  },\n  \"tensorboard_log_dir\": \"runs\\\\robovision_cnn_20261203_084825\"\n}"
+  }
+]
